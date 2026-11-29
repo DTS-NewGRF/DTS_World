@@ -22,7 +22,7 @@ item(FEAT_TRAINS, HYEL_120_Dual, 1116){
         
         //spec
         speed:                          150km/h;
-        power:                          8800 kW;
+        power:                          17600 kW;
         weight:                         260 ton;
         tractive_effort_coefficient:    0.3;
         air_drag_coefficient:           0.01;

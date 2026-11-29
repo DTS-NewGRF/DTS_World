@@ -10,7 +10,7 @@ grf {
     name :                             string(GRF_Name_with_Ver);
     desc :                             string(GRF_Desc);
     url :                              string(GRF_URL);
-    version :                          20261121;
+    version :                          20261129;
     min_compatible_version :           20261031;
 	
 	// Parameters 매개변수
