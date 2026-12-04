@@ -104,7 +104,7 @@ item (FEAT_TRAINS, PEX_Super_N_Tail, 1183){
     }
 
     graphics {
-        default:                        sw_HYEL_PEX_Super_TC_wagon;
+        default:                        sw_HYEL_PEX_Super_N_Tail;
         purchase:                       set_HYEL_PEX_Super_Tail_purchase;
         loading_speed:                  25;
         cost_factor:                    10;
