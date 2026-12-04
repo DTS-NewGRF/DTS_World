@@ -788,7 +788,8 @@ Livery_KTX_Sancheon_A1                     : KTX-Sancheon Atype 1
 Livery_KTX_Sancheon_A2                     : KTX-Sancheon Atype 2
 Livery_SRT                                 : SRT
 Livery_SRT_2cc                             : SRT 2cc
-Livery_KTX_Sancheon_B                      : KTX-Sancheon Btype 1
+Livery_KTX_Sancheon_B_IPM1                 : KTX-Sancheon Btype 1 IPM1
+Livery_KTX_Sancheon_B_IPM2                 : KTX-Sancheon Btype 1 IPM2
 Livery_KTX_Sancheon_BP                     : KTX-Sancheon Btype 2
 Livery_KTX_Gyeonggang_Blue                 : KTX-Gyeonggang Blue Livery
 Livery_KTX_Gyeonggang_White                : KTX-Gyeonggang White Livery

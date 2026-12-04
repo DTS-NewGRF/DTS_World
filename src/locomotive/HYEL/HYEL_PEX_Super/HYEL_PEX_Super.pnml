@@ -104,11 +104,12 @@ item (FEAT_TRAINS, PEX_Super_N_Tail, 1183){
     }
 
     graphics {
-        default:                        sw_HYEL_PEX_Super_TC_wagon;
+        default:                        sw_HYEL_PEX_Super_N_Tail;
         purchase:                       set_HYEL_PEX_Super_Tail_purchase;
         loading_speed:                  25;
         cost_factor:                    10;
         running_cost_factor:            50;
+        sound_effect:                   sw_TOSHIBASicStart_sound;
         }
     }
 
@@ -158,6 +159,7 @@ item (FEAT_TRAINS, PEX_Super_SN_Tail, 1184){
         loading_speed:                  25;
         cost_factor:                    10;
         running_cost_factor:            50;
+        sound_effect:                   sw_TOSHIBASicStart_sound;
         }
     }
 
@@ -206,6 +208,7 @@ item(FEAT_TRAINS, PEX_Super_Post_Tail, 1185){
         loading_speed:                  25;
         cost_factor:                    10;
         running_cost_factor:            50;
+        sound_effect:                   sw_TOSHIBASicStart_sound;
         }
         }
 
@@ -255,5 +258,6 @@ item(FEAT_TRAINS, PEX_Super_Generatar_Tail, 1186){
         cost_factor:                    10;
         running_cost_factor:            50;
         cargo_capacity:                 0;
+        sound_effect:                   sw_TOSHIBASicStart_sound;
         }
         }

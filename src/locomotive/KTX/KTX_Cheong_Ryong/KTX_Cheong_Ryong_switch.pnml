@@ -462,8 +462,7 @@ switch (FEAT_TRAINS, SELF, sw_articulated_KTX_Cheong_Ryong_Export_16Car, extra_c
 
 // 수송량
 switch(FEAT_TRAINS, SELF, sw_KTX_Cheong_Ryong_capacity_in_custom, cargo_subtype) {
-    0: return 65;
-    1: return 61;
+    0..1: return 65;
     2..3: return 63;
     4..10: return 61;
 }
