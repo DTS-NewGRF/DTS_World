@@ -470,7 +470,6 @@ sort(FEAT_TRAINS, [
     Glory_430_engine,               //1109
 
     // 고속열차 600
-    KTX_Taegeuk_engine,             //1027
     Glory_600_engine,               //1111
     VHST_600X_engine,               //1020
 

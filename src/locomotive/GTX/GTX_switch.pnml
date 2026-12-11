@@ -23,18 +23,6 @@ switch(FEAT_TRAINS, SELF, sw_GTX_engineT, train_is_driving_backwards) {
     1: set_GTX_engineT_Rev;
 }
 
-// 자유편성
-switch(FEAT_TRAINS, SELF, sw_GTX_engineT_Free, train_is_driving_backwards) {
-    0: set_GTX_engineT_Free;
-    1: set_GTX_engineT_Free_Rev;
-}
-
-// 기관차
-switch(FEAT_TRAINS, SELF, sw_GTX_engine, position_in_consist_from_end == 0 && num_vehs_in_consist > 1) {
-    1: sw_GTX_engineT_Free;
-    sw_GTX_engineH;
-}
-
 // 편성그래픽
 switch (FEAT_TRAINS, SELF, sw_GTX_8car, position_in_vehid_chain % 8) {
     0: sw_GTX_engineH; //default

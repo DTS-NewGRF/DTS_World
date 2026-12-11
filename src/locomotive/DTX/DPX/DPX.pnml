@@ -23,7 +23,7 @@ item(FEAT_TRAINS, DPX_14Car, 1079){
         //spec
         speed:                          600km/h;
         power:                          40000 kW;
-        weight:                         66 ton;
+        weight:                         924 ton;
         tractive_effort_coefficient:    0.86;
         
         //Model
