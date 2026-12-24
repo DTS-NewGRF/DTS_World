@@ -22,7 +22,7 @@ item(FEAT_TRAINS, Seoulmetro_2nd, 2260){
         }
 
     graphics {
-        purchase:                       set_Seoulmetro_2nd_purchase;
+        purchase:                       set_Seoulmetro_2nd_4000_purchase;
         }
         }
 
@@ -408,15 +408,68 @@ item(FEAT_TRAINS, Seoulmetro_2nd_3000_10Car, 2296){
 /*--------------------------------------------------------------------
 열차정보 10량
 --------------------------------------------------------------------*/
-item(FEAT_TRAINS, Seoulmetro_2nd_10Car, 2261){
+item(FEAT_TRAINS, Seoulmetro_2nd_4000_10Car, 2292){
     property {
-        name:                           string(NAME_Seoulmetro_2nd_10Car);
+        name:                           string(NAME_Seoulmetro_2nd_4000_10Car);
         climates_available:             ALL_CLIMATES;
-        introduction_date:              date(1994, 1, 1);
+        introduction_date:              date(2020, 1, 1);
         track_type:                     ELRL;
         engine_class:                   ENGINE_CLASS_ELECTRIC;
         sprite_id:                      SPRITE_ID_NEW_TRAIN;
         variant_group:                  Seoulmetro_2nd;
+        
+        //spec
+        speed:                          120km/h;
+        power:                          4200 kW;
+        weight:                         330 ton;
+        tractive_effort_coefficient:    0.3;
+        air_drag_coefficient:           0.01;
+        
+        //Model
+        model_life:                     VEHICLE_NEVER_EXPIRES;
+        vehicle_life:                   30;
+        retire_early:                   0;
+        reliability_decay:              0;
+        
+        //Cargo
+        cargo_capacity:                 121;
+        refittable_cargo_classes:       NO_CARGO_CLASS;
+        non_refittable_cargo_classes:   NO_CARGO_CLASS;
+        cargo_allow_refit:              [PASS];
+        cargo_disallow_refit:           [];
+        
+        //Costs
+        refit_cost:                     0;
+        running_cost_base:              RUNNING_COST_ELECTRIC;
+        
+        //Flags
+        misc_flags:                     bitmask(TRAIN_FLAG_FLIP, TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_2CC, TRAIN_FLAG_SPRITE_STACK);
+        extra_weight_per_wagon:         35 ton;
+        }
+
+    graphics {
+        default:                        sw_Seoulmetro_2nd_4000_10car;
+        articulated_part:               sw_articulated_Seoulmetro_2nd_4000_10car;
+        purchase:                       set_Seoulmetro_2nd_4000_purchase;
+        speed:                          sw_Metro_100_110_speed;
+        loading_speed:                  25;
+        cost_factor:                    10;
+        running_cost_factor:            150;
+        sound_effect:                   sw_HYUNDAIROTEMIGBTIPM1Kstart_sound;
+        }
+        }
+
+/*--------------------------------------------------------------------
+삭제예정
+--------------------------------------------------------------------*/
+item(FEAT_TRAINS, Seoulmetro_2nd_10Car, 2261){
+    property {
+        name:                           string(NAME_To_Be_Deleted);
+        climates_available:             NO_CLIMATE;
+        introduction_date:              date(1994, 1, 1);
+        track_type:                     ELRL;
+        engine_class:                   ENGINE_CLASS_ELECTRIC;
+        sprite_id:                      SPRITE_ID_NEW_TRAIN;
         
         //spec
         speed:                          120km/h;
@@ -450,12 +503,10 @@ item(FEAT_TRAINS, Seoulmetro_2nd_10Car, 2261){
     graphics {
         default:                        sw_Seoulmetro_2nd_10car;
         articulated_part:               sw_articulated_Seoulmetro_2nd_10car;
-        purchase:                       set_Seoulmetro_2nd_purchase;
+        purchase:                       set_Seoulmetro_2nd_4000_purchase;
         speed:                          sw_Metro_100_speed;
-        cargo_subtype_text:             sw_Seoulmetro_2nd_4000_10car_cargo_subtype_text;
         loading_speed:                  25;
         cost_factor:                    10;
         running_cost_factor:            150;
-        sound_effect:                   sw_Seoulmetro_2nd_sound;
         }
         }

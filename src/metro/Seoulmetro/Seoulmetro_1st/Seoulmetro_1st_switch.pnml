@@ -12,16 +12,21 @@ switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_7000_cargo_subtype_text, cargo_subty
     1: return string(Livery_Seoulmetro_1st_7000_New);
 }
 
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_4000_10car_cargo_subtype_text, cargo_subtype) {
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_10car_cargo_subtype_text, cargo_subtype) {
     0: return string(Livery_Seoulmetro_1st_1000_A);
     1: return string(Livery_Seoulmetro_1st_1000_B);
-    2: return string(Livery_Seoulmetro_1st_4000_GTO);
-    3: return string(Livery_Seoulmetro_1st_4000_IGBT);
 }
 
 switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_2000_3000_10car_cargo_subtype_text, cargo_subtype) {
     0: return string(Livery_Seoulmetro_1st_2000);
     1: return string(Livery_Seoulmetro_1st_3000);
+}
+
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_4000_cargo_subtype_text, cargo_subtype) {
+    0: return string(Livery_Seoulmetro_1st_4000_Mitsubishi_GTO);
+    1: return string(Livery_Seoulmetro_1st_4000_Alstom_GTO);
+    2: return string(Livery_Seoulmetro_1st_4000_Dawonsys_IGBT);
+    3: return string(Livery_Seoulmetro_1st_4000_Woojin_IGBT);
 }
 
 // 도색그래픽 세팅
@@ -70,30 +75,9 @@ switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_2000_3000_10car_engineT_Front, cargo
 }
 
 // 10량
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineH_Front, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_engineH;
-    2..3: set_Seoulmetro_1st_4000_engineH;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_panto_wagon, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_panto_wagon;
-    2..3: set_Seoulmetro_1st_4000_panto_wagon;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_wagon, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_wagon;
-    2..3: set_Seoulmetro_1st_4000_wagon;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_wagon_T, cargo_subtype) {
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_10car_wagon_T, cargo_subtype) {
     0: set_Seoulmetro_1000_wagon;
     1: set_Seoulmetro_1000_wagon_T2;
-    2..3: set_Seoulmetro_1st_4000_wagon;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineT_Front, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_engineT;
-    2..3: set_Seoulmetro_1st_4000_engineT;
 }
 
 // 후진방향
@@ -117,17 +101,6 @@ switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_2000_3000_10car_engineH_Back, cargo_
 switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_2000_3000_10car_engineT_Back, cargo_subtype) {
     0: set_Seoulmetro_2000_engineT_Rev;
     1: set_Seoulmetro_3000_engineT_Rev;
-}
-
-// 10량
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineH_Back, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_engineH_Rev;
-    2..3: set_Seoulmetro_1st_4000_engineH_Rev;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineT_Back, cargo_subtype) {
-    0..1: set_Seoulmetro_1000_engineT_Rev;
-    2..3: set_Seoulmetro_1st_4000_engineT_Rev;
 }
 
 // 전후진 통합 코드
@@ -209,14 +182,14 @@ switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_9000_engineT, train_is_driving_backw
 }
 
 // 10량
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineH, train_is_driving_backwards) {
-    0: sw_Seoulmetro_1st_10car_engineH_Front;
-    1: sw_Seoulmetro_1st_10car_engineH_Back;
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_10car_engineH, train_is_driving_backwards) {
+    0: set_Seoulmetro_1000_engineH;
+    1: set_Seoulmetro_1000_engineH_Rev;
 }
 
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car_engineT, train_is_driving_backwards) {
-    0: sw_Seoulmetro_1st_10car_engineT_Front;
-    1: sw_Seoulmetro_1st_10car_engineT_Back;
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_10car_engineT, train_is_driving_backwards) {
+    0: set_Seoulmetro_1000_engineT;
+    1: set_Seoulmetro_1000_engineT_Rev;
 }
 
 // 편성그래픽
@@ -305,15 +278,15 @@ switch (FEAT_TRAINS, SELF, sw_Seoulmetro_1st_7000_8car, position_in_vehid_chain 
     }
 
 // 10량
-switch (FEAT_TRAINS, SELF, sw_Seoulmetro_1st_10car, position_in_vehid_chain % 10) {
-    0: sw_Seoulmetro_1st_10car_engineH; //default
-    1..2: sw_Seoulmetro_1st_10car_panto_wagon;
-    3: sw_Seoulmetro_1st_10car_wagon_T;
-    4: sw_Seoulmetro_1st_10car_panto_wagon;
-    5: sw_Seoulmetro_1st_10car_wagon;
-    6: sw_Seoulmetro_1st_10car_wagon_T;
-    7..8: sw_Seoulmetro_1st_10car_panto_wagon;
-    9: sw_Seoulmetro_1st_10car_engineT;
+switch (FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_10car, position_in_vehid_chain % 10) {
+    0: sw_Seoulmetro_1st_1000_10car_engineH; //default
+    1..2: set_Seoulmetro_1000_panto_wagon;
+    3: sw_Seoulmetro_1st_1000_10car_wagon_T;
+    4: set_Seoulmetro_1000_panto_wagon;
+    5: set_Seoulmetro_1000_wagon;
+    6: sw_Seoulmetro_1st_1000_10car_wagon_T;
+    7..8: set_Seoulmetro_1000_panto_wagon;
+    9: sw_Seoulmetro_1st_1000_10car_engineT;
     }
 
 // 2000, 3000
@@ -326,6 +299,17 @@ switch (FEAT_TRAINS, SELF, sw_Seoulmetro_1st_2000_3000_10car, position_in_vehid_
     5..7: sw_Seoulmetro_1st_2000_3000_10car_wagon;
     8: sw_Seoulmetro_1st_2000_3000_10car_panto_wagon;
     9: sw_Seoulmetro_1st_2000_3000_10car_engineT;
+    }
+
+// 4000
+switch (FEAT_TRAINS, SELF, sw_Seoulmetro_1st_4000_10car, position_in_vehid_chain % 10) {
+    0: sw_Seoulmetro_1st_4000_engineH; //default
+    1..2: set_Seoulmetro_1st_4000_panto_wagon;
+    3: set_Seoulmetro_1st_4000_wagon;
+    4: set_Seoulmetro_1st_4000_panto_wagon;
+    5..6: set_Seoulmetro_1st_4000_wagon;
+    7..8: set_Seoulmetro_1st_4000_panto_wagon;
+    9: sw_Seoulmetro_1st_4000_engineT;
     }
 
 // 편성수
@@ -374,8 +358,8 @@ switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_1st_7000_8Car, extra_callba
     return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
     }
 
-switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_1st_1000_4000_10car, extra_callback_info1) {
-    1..9: Seoulmetro_1st_1000_4000_10Car;
+switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_1st_1000_10car, extra_callback_info1) {
+    1..9: Seoulmetro_1st_1000_10Car;
     return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
     }
 
@@ -384,17 +368,22 @@ switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_1st_2000_3000_10car, extra_
     return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
     }
 
-// 사운드
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_1000_4000_sound, cargo_subtype) {
-    1: sw_MITSUBISHIGTOKstart_sound;
-    2: sw_MITSUBISHIGTOKstart_sound;
-    3: sw_DAWONSYSIGBTstart_sound;
-    sw_MITSUBISHIGTOKstart_sound;
-}
+switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_1st_4000_10car, extra_callback_info1) {
+    1..9: Seoulmetro_1st_4000_10Car;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+    }
 
+// 사운드
 switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_5000_sound, cargo_subtype) {
     1: sw_DAWONSYSIGBTstart_sound;
     sw_ABBGTOstart_sound;
+}
+
+switch(FEAT_TRAINS, SELF, sw_Seoulmetro_1st_4000_sound, cargo_subtype) {
+    1: sw_ALSTOMGTOstart_sound;
+    2: sw_DAWONSYSIGBTstart_sound;
+    3: sw_WOOJIN_IGBT_1start_sound;
+    sw_MITSUBISHIGTOKstart_sound;
 }
 
 // 속도

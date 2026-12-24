@@ -13,17 +13,6 @@ switch(FEAT_TRAINS, SELF, sw_Seoulmetro_5th_2000_engineT, train_is_driving_backw
     1: set_Seoulmetro_5th_2000_engineT_Rev;
 }
 
-// 4000
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_5th_4000_engineH, train_is_driving_backwards) {
-    0: set_Seoulmetro_5th_4000_engineH;
-    1: set_Seoulmetro_5th_4000_engineH_Rev;
-}
-
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_5th_4000_engineT, train_is_driving_backwards) {
-    0: set_Seoulmetro_5th_4000_engineT;
-    1: set_Seoulmetro_5th_4000_engineT_Rev;
-}
-
 // 7000
 switch(FEAT_TRAINS, SELF, sw_Seoulmetro_5th_7000_engineH, train_is_driving_backwards) {
     0: set_Seoulmetro_5th_7000_engineH;
@@ -74,18 +63,6 @@ switch (FEAT_TRAINS, SELF, sw_Seoulmetro_5th_7000_8car, position_in_vehid_chain 
     5: set_Seoulmetro_5th_7000_wagon_2_4_5D_6;
     6: set_Seoulmetro_5th_7000_wagon_3_7;
     7: sw_Seoulmetro_5th_7000_engineT;
-    }
-
-// 10량 4000호대
-switch (FEAT_TRAINS, SELF, sw_Seoulmetro_5th_4000_10car, position_in_vehid_chain % 10) {
-    0: sw_Seoulmetro_5th_4000_engineH; //default
-    1: set_Seoulmetro_5th_4000_wagon;
-    2: set_Seoulmetro_5th_4000_panto_wagon;
-    3: set_Seoulmetro_5th_4000_wagon;
-    4: set_Seoulmetro_5th_4000_panto_wagon;
-    5..7: set_Seoulmetro_5th_4000_wagon;
-    8: set_Seoulmetro_5th_4000_panto_wagon;
-    9: sw_Seoulmetro_5th_4000_engineT;
     }
 
 // 편성수

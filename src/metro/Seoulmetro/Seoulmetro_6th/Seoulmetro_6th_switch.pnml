@@ -13,8 +13,3 @@ switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_6th_7000_8car, extra_callba
     1..7: Seoulmetro_6th_7000_8Car;
     return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
     }
-
-switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_6th_4000_10car, extra_callback_info1) {
-    1..9: Seoulmetro_6th_4000_10Car;
-    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
-    }

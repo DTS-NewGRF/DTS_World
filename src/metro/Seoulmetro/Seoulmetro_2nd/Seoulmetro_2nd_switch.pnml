@@ -2,11 +2,6 @@
 스위치
 --------------------------------------------------------------------*/
 // 도색명
-switch(FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_4000_10car_cargo_subtype_text, cargo_subtype) {
-    0: return string(Livery_Seoulmetro_2nd_GTO);
-    1: return string(Livery_Seoulmetro_2nd_IGBT);
-}
-
 switch(FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_2000_10car_cargo_subtype_text, cargo_subtype) {
     0: return string(Livery_Seoulmetro_2nd_2000_A);
     1: return string(Livery_Seoulmetro_2nd_2000_B);
@@ -154,14 +149,21 @@ switch (FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_3000_10car, position_in_vehid_chain
     }
 
 // 10량 4000호대
-switch (FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_10car, position_in_vehid_chain % 10) {
+switch (FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_4000_10car, position_in_vehid_chain % 10) {
     0: sw_Seoulmetro_2nd_4000_engineH; //default
-    1..2: set_Seoulmetro_2nd_4000_panto_wagon;
+    1: set_Seoulmetro_2nd_4000_wagon;
+    2: set_Seoulmetro_2nd_4000_panto_wagon;
     3: set_Seoulmetro_2nd_4000_wagon;
     4: set_Seoulmetro_2nd_4000_panto_wagon;
-    5..6: set_Seoulmetro_2nd_4000_wagon;
-    7..8: set_Seoulmetro_2nd_4000_panto_wagon;
+    5..7: set_Seoulmetro_2nd_4000_wagon;
+    8: set_Seoulmetro_2nd_4000_panto_wagon;
     9: sw_Seoulmetro_2nd_4000_engineT;
+    }
+
+// 삭제예정
+switch (FEAT_TRAINS, SELF, sw_Seoulmetro_2nd_10car, position_in_vehid_chain % 10) {
+    0: set_Deleted_A; //default
+    1..9: set_Deleted_B;
     }
 
 // 편성량
@@ -197,6 +199,11 @@ switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_2nd_2000_10car, extra_callb
 
 switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_2nd_3000_10car, extra_callback_info1) {
     1..9: Seoulmetro_2nd_3000_10Car;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+    }
+
+switch (FEAT_TRAINS, SELF, sw_articulated_Seoulmetro_2nd_4000_10car, extra_callback_info1) {
+    1..9: Seoulmetro_2nd_4000_10Car;
     return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
     }
 

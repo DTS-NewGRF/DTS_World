@@ -243,21 +243,21 @@ item(FEAT_TRAINS, Seoulmetro_5th_7000_8Car, 2303){
         }
 
 /*--------------------------------------------------------------------
-열차정보 10량
+열차정보
 --------------------------------------------------------------------*/
-item(FEAT_TRAINS, Seoulmetro_5th_4000_10Car, 2399){
+item(FEAT_TRAINS, Seoulmetro_5th_4000_10Car, 2568){
     property {
         name:                           string(NAME_Seoulmetro_5th_4000_10Car);
         climates_available:             ALL_CLIMATES;
-        introduction_date:              date(2024, 1, 1);
+        introduction_date:              date(2027, 1, 1);
         track_type:                     ELRL;
         engine_class:                   ENGINE_CLASS_ELECTRIC;
         sprite_id:                      SPRITE_ID_NEW_TRAIN;
         variant_group:                  Seoulmetro_5th;
         
         //spec
-        speed:                          120km/h;
-        power:                          3360 kW;
+        speed:                          110km/h;
+        power:                          4200 kW;
         weight:                         330 ton;
         tractive_effort_coefficient:    0.3;
         air_drag_coefficient:           0.01;
@@ -285,13 +285,13 @@ item(FEAT_TRAINS, Seoulmetro_5th_4000_10Car, 2399){
         }
 
     graphics {
-        default:                        sw_Seoulmetro_5th_4000_10car;
+        default:                        sw_Seoulmetro_2nd_1000_10car;
         articulated_part:               sw_articulated_Seoulmetro_5th_4000_10car;
-        purchase:                       set_Seoulmetro_5th_4000_purchase;
-        speed:                          sw_Metro_80_110_speed;
+        purchase:                       set_Seoulmetro_2nd_1000_purchase;
+        speed:                          sw_Metro_110_speed;
         loading_speed:                  25;
         cost_factor:                    10;
         running_cost_factor:            150;
-        sound_effect:                   sw_TOSHIBAIGBTPMSMstart_sound;
+        sound_effect:                   sw_WOOJINMITSUBISHIIGBT2start_sound;
         }
         }

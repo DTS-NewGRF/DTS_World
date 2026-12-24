@@ -94,8 +94,9 @@ sort(FEAT_TRAINS, [
     Seoulmetro_1st_5000_8Car,       //2300
     Seoulmetro_1st_6000_8Car,       //2310
     Seoulmetro_1st_7000_8Car,       //2309
-    Seoulmetro_1st_1000_4000_10Car, //2257
+    Seoulmetro_1st_1000_10Car,      //2257
     Seoulmetro_1st_2000_3000_10Car, //2285
+    Seoulmetro_1st_4000_10Car,      //1027
     Seoulmetro_2nd,                 //2260
     Seoulmetro_2nd_4Car,            //2286
     Seoulmetro_2nd_6Car,            //2287
@@ -104,13 +105,13 @@ sort(FEAT_TRAINS, [
     Seoulmetro_2nd_1000_10Car,      //2566
     Seoulmetro_2nd_2000_10Car,      //2288
     Seoulmetro_2nd_3000_10Car,      //2296
-    Seoulmetro_2nd_10Car,           //2261
+    Seoulmetro_2nd_4000_10Car,      //2292
     Seoulmetro_3rd,                 //2289
     Seoulmetro_3rd_8000_6Car,       //2316
     Seoulmetro_3rd_5000_8Car,       //2301
     Seoulmetro_3rd_7000_8Car,       //2314
     Seoulmetro_3rd_2000_10Car,      //2291
-    Seoulmetro_3rd_4000_10Car,      //2292
+    Seoulmetro_3rd_4000_10Car,      //2297
     Seoulmetro_4th,                 //2294
     Seoulmetro_4th_4Car,            //2295
     Seoulmetro_4th_8000_6Car,       //2400
@@ -118,16 +119,14 @@ sort(FEAT_TRAINS, [
     Seoulmetro_4th_5000_8Car,       //2302
     Seoulmetro_4th_7000_8Car,       //2315
     Seoulmetro_4th_2000_10Car,      //2293
-    Seoulmetro_4th_4000_10Car,      //2297
+    Seoulmetro_4th_4000_10Car,      //2399
     Seoulmetro_5th,                 //2398
     Seoulmetro_5th_2000_6Car,       //2290
     Seoulmetro_5th_8000_6Car,       //2569
     Seoulmetro_5th_5000_8Car,       //2401
     Seoulmetro_5th_7000_8Car,       //2303
-    Seoulmetro_5th_4000_10Car,      //2399
-    Seoulmetro_6th,                 //2567
+    Seoulmetro_5th_4000_10Car,      //2568
     Seoulmetro_6th_7000_8Car,       //2560
-    Seoulmetro_6th_4000_10Car,      //2568
     Seoulmetro_7th_7000_8Car,       //2404
 
     // 인천교통공사

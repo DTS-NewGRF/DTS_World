@@ -28,6 +28,7 @@
 |1024|Nuriro_wagon|
 |1025|Nuriro_DD_engine|
 |1026|Nuriro_DD_wagon|
+|1027|Seoulmetro_1st_4000_10Car|
 |~1030|[공백] |
 |1031|KTX_Sancheon_DD_10Car|
 |~1047|[공백] |
@@ -383,10 +384,10 @@
 |2254|Korail_Rheostatic_10Car|
 |2255|[그룹명] Seoulmetro_1st|
 |2256|Seoulmetro_1st_4000_6Car|
-|2257|Seoulmetro_1st_1000_4000_10Car|
+|2257|Seoulmetro_1st_1000_10Car|
 |~2259|[공백]|
 |2260|[그룹명] Seoulmetro_2nd|
-|2261|Seoulmetro_2nd_10Car|
+|2261|1.75 삭제예정 |
 |2262|[공백] |
 |2263|Hankyu_1000_8Car|
 |2264|Hankyu_1300_8Car|
@@ -414,12 +415,12 @@
 |2289|[그룹명] Seoulmetro_3rd|
 |2290|Seoulmetro_5th_2000_6Car|
 |2291|Seoulmetro_3rd_2000_10Car|
-|2292|Seoulmetro_3rd_4000_10Car|
+|2292|Seoulmetro_2nd_4000_10Car|
 |2293|Seoulmetro_4th_2000_10Car|
 |2294|[그룹명] Seoulmetro_4th|
 |2295|Seoulmetro_4th_4Car|
 |2296|Seoulmetro_2nd_3000_10Car|
-|2297|Seoulmetro_4th_4000_10Car|
+|2297|Seoulmetro_3rd_4000_10Car|
 |2298|DEL7000|
 |2299|NEL_8100|
 |2300|Seoulmetro_1st_5000_8Car|
@@ -488,7 +489,7 @@
 |2396|DEL4400|
 |2397|V_Train_Passenger_Car|
 |2398|[그룹명] Seoulmetro_5th|
-|2399|Seoulmetro_5th_4000_10Car|
+|2399|Seoulmetro_4th_4000_10Car|
 |2400|Seoulmetro_4th_8000_6Car|
 |2401|Seoulmetro_5th_5000_8Car|
 |2402|Thalys_PBKA_10Car|
@@ -579,8 +580,8 @@
 |~2564|[공백] |
 |2565|Busanmetro_2nd_2000_6Car|
 |2566|Seoulmetro_2nd_1000_10Car|
-|2567|[그룹명] Seoulmetro_6th|
-|2568|Seoulmetro_6th_4000_10Car|
+|2567|[공백] |
+|2568|Seoulmetro_5th_4000_10Car|
 |2569|Seoulmetro_5th_8000_6Car|
 |2570|TLX_5Car|
 |2571|EMU900_10Car|

@@ -126,8 +126,9 @@ NAME_Seoulmetro_1st_9000_6Car              : [6량] 서울교통공사 1세대 9
 NAME_Seoulmetro_1st_5000_8Car              : [8량] 서울교통공사 1세대 5000호대 전동차
 NAME_Seoulmetro_1st_6000_8Car              : [8량] 서울교통공사 1세대 6000호대 전동차
 NAME_Seoulmetro_1st_7000_8Car              : [8량] 서울교통공사 1세대 7000호대 전동차
-NAME_Seoulmetro_1st_1000_4000_10Car        : [10량] 서울교통공사 1세대 1000, 4000호대 전동차
+NAME_Seoulmetro_1st_1000_10Car             : [10량] 서울교통공사 1세대 1000호대 전동차
 NAME_Seoulmetro_1st_2000_3000_10Car        : [10량] 서울교통공사 1세대 2000, 3000호대 전동차
+NAME_Seoulmetro_1st_4000_10Car             : [10량] 서울교통공사 1세대 4000호대 전동차
 NAME_Group_Seoulmetro_2nd                  : 서울교통공사 2세대 전동차
 NAME_Seoulmetro_2nd_4Car                   : [4량] 서울교통공사 2세대 2000호대 전동차
 NAME_Seoulmetro_2nd_6Car                   : [6량] 서울교통공사 2세대 2000호대 전동차
@@ -136,12 +137,12 @@ NAME_Seoulmetro_2nd_7000_8Car              : [8량] 서울교통공사 2세대 7
 NAME_Seoulmetro_2nd_1000_10Car             : [10량] 서울교통공사 2세대 1000호대 전동차
 NAME_Seoulmetro_2nd_2000_10Car             : [10량] 서울교통공사 2세대 2000호대 전동차
 NAME_Seoulmetro_2nd_3000_10Car             : [10량] 서울교통공사 2세대 3000호대 전동차
-NAME_Seoulmetro_2nd_10Car                  : [10량] 서울교통공사 2세대 4000호대 전동차
+NAME_Seoulmetro_2nd_4000_10Car             : [10량] 서울교통공사 2세대 4000호대 전동차
 NAME_Group_Seoulmetro_3rd                  : 서울교통공사 3세대 전동차
-NAME_Seoulmetro_3rd_6Car                   : [6량] 서울교통공사 3세대 2000호대 전동차 (5세대 동일)
+NAME_Seoulmetro_3rd_6Car                   : [6량] 서울교통공사 3세대 8000호대 전동차
 NAME_Seoulmetro_3rd_5000_8Car              : [8량] 서울교통공사 3세대 5000호대 전동차
 NAME_Seoulmetro_3rd_7000_8Car              : [8량] 서울교통공사 3세대 7000호대 전동차
-NAME_Seoulmetro_3rd_2000_10Car             : [10량] 서울교통공사 3세대 2000호대 전동차 (5세대 동일)
+NAME_Seoulmetro_3rd_2000_10Car             : [10량] 서울교통공사 3세대 2000호대 전동차
 NAME_Seoulmetro_3rd_4000_10Car             : [10량] 서울교통공사 3세대 4000호대 전동차
 NAME_Group_Seoulmetro_4th                  : 서울교통공사 4세대 전동차
 NAME_Seoulmetro_4th_4Car                   : [4량] 서울교통공사 4세대 2000호대 전동차
@@ -159,7 +160,6 @@ NAME_Seoulmetro_5th_7000_8Car              : [8량] 서울교통공사 5세대 7
 NAME_Seoulmetro_5th_4000_10Car             : [10량] 서울교통공사 5세대 4000호대 전동차
 NAME_Group_Seoulmetro_6th                  : 서울교통공사 6세대 전동차
 NAME_Seoulmetro_6th_7000_8Car              : [8량] 서울교통공사 6세대 7000호대 전동차
-NAME_Seoulmetro_6th_4000_10Car             : [10량] 서울교통공사 6세대 4000호대 전동차
 NAME_Seoulmetro_7th_7000_8Car              : [8량] 서울교통공사 7세대 7000호대 전동차
 NAME_Group_Incheonmetro                    : 인천교통공사 전동차
 NAME_Incheonmetro_1000_1st_8Car            : [8량] 인천교통공사 1000호대 1세대 전동차
@@ -605,16 +605,16 @@ Livery_Seoulmetro_1st_1000_A               : 서울교통공사 1세대 1000호�
 Livery_Seoulmetro_1st_1000_B               : 서울교통공사 1세대 1000호대 (초기저항 부수객차 편성)
 Livery_Seoulmetro_1st_2000                 : 서울교통공사 1세대 2000호대
 Livery_Seoulmetro_1st_3000                 : 서울교통공사 1세대 3000호대
-Livery_Seoulmetro_1st_4000_GTO             : 서울교통공사 1세대 4000호대 GTO
-Livery_Seoulmetro_1st_4000_IGBT            : 서울교통공사 1세대 4000호대 IGBT
+Livery_Seoulmetro_1st_4000_Mitsubishi_GTO  : 미쓰비시 GTO
+Livery_Seoulmetro_1st_4000_Alstom_GTO      : 알스톰 GTO
+Livery_Seoulmetro_1st_4000_Dawonsys_IGBT   : 다윈시스 IGBT
+Livery_Seoulmetro_1st_4000_Woojin_IGBT     : 우진산전 IGBT
 Livery_Seoulmetro_1st_5000_GTO             : 서울교통공사 1세대 5000호대 GTO
 Livery_Seoulmetro_1st_5000_IGBT            : 서울교통공사 1세대 5000호대 IGBT
 Livery_Seoulmetro_1st_7000_Old             : 서울교통공사 1세대 7000호대 초기도색
 Livery_Seoulmetro_1st_7000_New             : 서울교통공사 1세대 7000호대 현도색
 Livery_Seoulmetro_2nd_2000_A               : 서울교통공사 2세대 2000호대
 Livery_Seoulmetro_2nd_2000_B               : 서울교통공사 2세대 2000호대 초퍼부수객차
-Livery_Seoulmetro_2nd_GTO                  : 서울교통공사 2세대 4000호대 GTO
-Livery_Seoulmetro_2nd_IGBT                 : 서울교통공사 2세대 4000호대 IGBT
 Livery_Incheonmetro_1000_1st_New           : 신도색
 Livery_Incheonmetro_1000_1st_Old_IGBT_1lv  : 구도색 IGBT 1lv
 Livery_Incheonmetro_1000_1st_Old_IGBT_2lv  : 구도색 IGBT 2lv

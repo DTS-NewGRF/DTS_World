@@ -97,3 +97,5 @@ spriteset(set_Deleted_A, "Deleted_Train_Image.png"){
 spriteset(set_Deleted_B, "Deleted_Train_Image.png"){
     DTS_temp(80, 27)
 }
+
+// Seoulmetro_2nd_10Car, 2261

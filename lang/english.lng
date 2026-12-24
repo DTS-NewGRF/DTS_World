@@ -126,8 +126,9 @@ NAME_Seoulmetro_1st_9000_6Car              : [6Car] Seoulmetro 1st 9000
 NAME_Seoulmetro_1st_5000_8Car              : [8Car] Seoulmetro 1st 5000
 NAME_Seoulmetro_1st_6000_8Car              : [8Car] Seoulmetro 1st 6000
 NAME_Seoulmetro_1st_7000_8Car              : [8Car] Seoulmetro 1st 7000
-NAME_Seoulmetro_1st_1000_4000_10Car        : [10Car] Seoulmetro 1st 1000, 4000
+NAME_Seoulmetro_1st_1000_10Car             : [10Car] Seoulmetro 1st 1000
 NAME_Seoulmetro_1st_2000_3000_10Car        : [10Car] Seoulmetro 1st 2000, 3000
+NAME_Seoulmetro_1st_4000_10Car             : [10Car] Seoulmetro 1st 4000
 NAME_Group_Seoulmetro_2nd                  : Seoulmetro 2nd
 NAME_Seoulmetro_2nd_4Car                   : [4Car] Seoulmetro 2nd 2000
 NAME_Seoulmetro_2nd_6Car                   : [6Car] Seoulmetro 2nd 2000
@@ -136,12 +137,12 @@ NAME_Seoulmetro_2nd_7000_8Car              : [8Car] Seoulmetro 2nd 7000
 NAME_Seoulmetro_2nd_1000_10Car             : [10Car] Seoulmetro 2nd 1000
 NAME_Seoulmetro_2nd_2000_10Car             : [10Car] Seoulmetro 2nd 2000
 NAME_Seoulmetro_2nd_3000_10Car             : [10Car] Seoulmetro 2nd 3000
-NAME_Seoulmetro_2nd_10Car                  : [10Car] Seoulmetro 2nd 
+NAME_Seoulmetro_2nd_4000_10Car             : [10Car] Seoulmetro 2nd 4000
 NAME_Group_Seoulmetro_3rd                  : Seoulmetro 3rd
-NAME_Seoulmetro_3rd_6Car                   : [6Car] Seoulmetro 3rd 2000
+NAME_Seoulmetro_3rd_6Car                   : [6Car] Seoulmetro Line 8 3rd 3VF
 NAME_Seoulmetro_3rd_5000_8Car              : [8Car] Seoulmetro 3rd 5000
 NAME_Seoulmetro_3rd_7000_8Car              : [8Car] Seoulmetro 3rd 7000
-NAME_Seoulmetro_3rd_2000_10Car             : [10Car] Seoulmetro 3rd 2000 (= 5th)
+NAME_Seoulmetro_3rd_2000_10Car             : [10Car] Seoulmetro 3rd 2000
 NAME_Seoulmetro_3rd_4000_10Car             : [10Car] Seoulmetro 3rd 4000
 NAME_Group_Seoulmetro_4th                  : Seoulmetro 4th
 NAME_Seoulmetro_4th_4Car                   : [4Car] Seoulmetro 4th 2000
@@ -159,7 +160,6 @@ NAME_Seoulmetro_5th_7000_8Car              : [8Car] Seoulmetro 5th 7000
 NAME_Seoulmetro_5th_4000_10Car             : [10Car] Seoulmetro 5th 4000
 NAME_Group_Seoulmetro_6th                  : Seoulmetro 6th
 NAME_Seoulmetro_6th_7000_8Car              : [8Car] Seoulmetro 6th 7000
-NAME_Seoulmetro_6th_4000_10Car             : [10Car] Seoulmetro 6th 4000
 NAME_Seoulmetro_7th_7000_8Car              : [8Car] Seoulmetro 7th 7000
 NAME_Group_Incheonmetro                    : Incheon Metro
 NAME_Incheonmetro_1000_1st_8Car            : [8car] Incheonmetro 1000 1st
@@ -605,16 +605,16 @@ Livery_Seoulmetro_1st_1000_A               : Seoulmetro 1st 1000 A
 Livery_Seoulmetro_1st_1000_B               : Seoulmetro 1st 1000 B
 Livery_Seoulmetro_1st_2000                 : Seoulmetro 1st 2000
 Livery_Seoulmetro_1st_3000                 : Seoulmetro 1st 3000
-Livery_Seoulmetro_1st_4000_GTO             : Seoulmetro 1st 4000 GTO
-Livery_Seoulmetro_1st_4000_IGBT            : Seoulmetro 1st 4000 IGBT
+Livery_Seoulmetro_1st_4000_Mitsubishi_GTO  : MITSUBISHI GTO
+Livery_Seoulmetro_1st_4000_Alstom_GTO      : ALSTOM GTO
+Livery_Seoulmetro_1st_4000_Dawonsys_IGBT   : DAWONSYS IGBT
+Livery_Seoulmetro_1st_4000_Woojin_IGBT     : WOOJIN IGBT
 Livery_Seoulmetro_1st_5000_GTO             : Seoulmetro 1st 5000 GTO
 Livery_Seoulmetro_1st_5000_IGBT            : Seoulmetro 1st 5000 IGBT
 Livery_Seoulmetro_1st_7000_Old             : Seoulmetro 1st 7000 Old
 Livery_Seoulmetro_1st_7000_New             : Seoulmetro 1st 7000 New
 Livery_Seoulmetro_2nd_2000_A               : Seoulmetro 2nd 2000 A
 Livery_Seoulmetro_2nd_2000_B               : Seoulmetro 2nd 2000 B
-Livery_Seoulmetro_2nd_GTO                  : Seoulmetro 2nd 4000 GTO
-Livery_Seoulmetro_2nd_IGBT                 : Seoulmetro 2nd 4000 IGBT
 Livery_Incheonmetro_1000_1st_New           : New
 Livery_Incheonmetro_1000_1st_Old_IGBT_1lv  : Old IGBT 1lv
 Livery_Incheonmetro_1000_1st_Old_IGBT_2lv  : Old IGBT 2lv

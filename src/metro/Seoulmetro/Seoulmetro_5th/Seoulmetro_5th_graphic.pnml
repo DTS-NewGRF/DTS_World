@@ -29,33 +29,6 @@ spriteset(set_Seoulmetro_5th_2000_engineT, "src/metro/Seoulmetro/Seoulmetro_5th/
 }
 
 /*--------------------------------------------------------------------
-서울교통공사 4000호대
---------------------------------------------------------------------*/
-spriteset(set_Seoulmetro_5th_4000_engineH, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp(80, 0)
-}
-
-spriteset(set_Seoulmetro_5th_4000_engineH_Rev, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp_r(80, 27)
-}
-
-spriteset(set_Seoulmetro_5th_4000_wagon, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp(80, 54)
-}
-
-spriteset(set_Seoulmetro_5th_4000_panto_wagon, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp(80, 81)
-}
-
-spriteset(set_Seoulmetro_5th_4000_engineT_Rev, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp_r(80, 108)
-}
-
-spriteset(set_Seoulmetro_5th_4000_engineT, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
-    DTS_temp(80, 135)
-}
-
-/*--------------------------------------------------------------------
 서울교통공사 5000호대
 - 그래픽은 4세대 에서 사용
 - 서울교통공사 4세대 8000호대 열차 사용
@@ -101,10 +74,6 @@ spriteset(set_Seoulmetro_5th_7000_engineT, "src/metro/Seoulmetro/Seoulmetro_5th/
 구매정보
 -------------------------------------------------------------------*/
 spriteset(set_Seoulmetro_5th_2000_purchase, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_2000.png"){
-    tmpl_purchase(0, 0)
-}
-
-spriteset(set_Seoulmetro_5th_4000_purchase, "src/metro/Seoulmetro/Seoulmetro_5th/Seoulmetro_5th_4000.png"){
     tmpl_purchase(0, 0)
 }
 

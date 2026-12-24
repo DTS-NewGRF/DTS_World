@@ -40,7 +40,7 @@ switch(FEAT_TRAINS, SELF, sw_ALSTOM_IGBT_Start_sound, extra_callback_info1) {
 ALSTOMGTOstart.wav
 적용열차
 - 부산교통공사 2000호대 1세대
-- 서울교통공사 4000호대 2세대 GTO
+- 서울교통공사 4000호대 1세대
 - 서울교통공사 7000호대
 - 서울교통공사 8000호대
 --------------------------------------------------------------------*/
@@ -418,7 +418,7 @@ switch(FEAT_TRAINS, SELF, sw_MITSUBISHIGTO1start_sound, extra_callback_info1) {
 /*--------------------------------------------------------------------
 MITSUBISHIGTOKstart.wav
 적용열차
-- 서울교통공사 1000, 4000호대 1세대 GTO
+- 서울교통공사 1000, 4000호대 1세대
 - 한국철도공사 3000호대
 --------------------------------------------------------------------*/
 switch(FEAT_TRAINS, SELF, sw_MITSUBISHIGTOKstart_sound, extra_callback_info1) {
@@ -823,7 +823,7 @@ switch(FEAT_TRAINS, SELF, sw_TOYODENKIIGBTStart_sound, extra_callback_info1) {
 /*--------------------------------------------------------------------
 WOOJIN_IGBT_1start.wav
 적용열차
-- 서울교통공사 4000호대 2세대 IGBT
+- 서울교통공사 4000호대 1세대
 - 인천교통공사 1000호대 1세대 1GBT 2lv
 --------------------------------------------------------------------*/
 switch(FEAT_TRAINS, SELF, sw_WOOJIN_IGBT_1start_sound, extra_callback_info1) {
