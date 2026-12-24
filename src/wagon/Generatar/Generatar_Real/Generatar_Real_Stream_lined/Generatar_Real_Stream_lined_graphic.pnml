@@ -17,24 +17,28 @@ spriteset(set_Generatar_Real_Stream_lined_OLM, "src/wagon/Generatar/Generatar_Re
     DTS_temp_mini_7(80, 81)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_OSS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_OSM, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 108)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_OJS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_OSS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 135)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_NLS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_OJS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 162)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_NLM, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_NLS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 189)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_NSS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_NLM, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 216)
+}
+
+spriteset(set_Generatar_Real_Stream_lined_NSS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+    DTS_temp_mini_7(80, 243)
 }
 
 spriteset(set_Generatar_Real_Stream_lined_NJS, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined_32bpp.png") {
@@ -46,31 +50,31 @@ spriteset(set_Generatar_Real_Stream_lined_HR, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP
 }
 
 spriteset(set_Generatar_Real_Stream_lined_MR, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
-    DTS_temp_mini_7(80, 297)
-}
-
-spriteset(set_Generatar_Real_Stream_lined_SB, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 324)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_SP, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_SB, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 351)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_JA, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_SP, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 378)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_WG, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_JA, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 405)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_WN, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_WG, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 432)
 }
 
-spriteset(set_Generatar_Real_Stream_lined_NS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+spriteset(set_Generatar_Real_Stream_lined_WN, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
     DTS_temp_mini_7(80, 459)
+}
+
+spriteset(set_Generatar_Real_Stream_lined_NS, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
+    DTS_temp_mini_7(80, 486)
 }
 
 spriteset(set_Generatar_Real_Stream_lined_NA, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined_32bpp.png") {
@@ -86,12 +90,12 @@ spriteset(set_Generatar_Real_Stream_lined_GY, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP
 }
 
 spriteset(set_Generatar_Real_Stream_lined_LMM, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png") {
-    DTS_temp_mini_7(80, 540)
+    DTS_temp_mini_7(80, 567)
 }
 
 /*--------------------------------------------------------------------
 구매정보
 --------------------------------------------------------------------*/
 spriteset(sw_Generatar_Real_Stream_lined_purchase, "src/wagon/Generatar/Generatar_Real/Generatar_Real_Stream_lined/Generatar_Real_Stream_lined.png"){
-    tmpl_wagon_purchase(0, 540)
+    tmpl_wagon_purchase(0, 567)
 }
