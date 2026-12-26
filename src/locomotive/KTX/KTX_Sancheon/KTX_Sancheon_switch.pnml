@@ -193,8 +193,8 @@ switch(FEAT_TRAINS, SELF, sw_KTX_Sancheon_wagon_length_in_custom, position_in_ve
 }
 // 수송량
 switch(FEAT_TRAINS, SELF, sw_KTX_Sancheon_capacity_in_custom, cargo_subtype) {
-    0..3: return 38;
-    4..6: return 41;
+    0..1: return 38;
+    2..6: return 41;
 }
 
 // 사운드
